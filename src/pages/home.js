@@ -64,6 +64,7 @@ function nextShow(site, upcoming, todayIso) {
                 <p class="coda__label coda__label--next">${dateLine(gig)} · <span data-countdown="${gig.date}">${countdown(gig.date, todayIso)}</span></p>
                 <h3 class="coda__name"><a href="${gig.url}">${gig.venue}</a></h3>
                 ${where(gig) ? html`<p class="coda__where">${where(gig)}</p>` : ''}
+                ${gig.info ? html`<p class="coda__text">${gig.info}</p>` : ''}
                 <div class="actions">
                   ${gig.tickets ? html`<a class="button button--strong" href="${gig.tickets}" rel="noopener" target="_blank">Tickets<span class="visually-hidden"> for ${gig.venue} (opens in a new tab)</span></a>` : ''}
                   <a class="button" href="${gig.url}calendar.ics" download="falling-for-roza-${gig.id}.ics">Add to calendar<span class="visually-hidden">: ${gig.venue}</span></a>

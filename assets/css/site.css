@@ -5,7 +5,7 @@
  * as prints. Red marks what's coming up; in the footer the roots spread
  * out under it.
  *
- * Type: Forum for names and titles (it sits close to the wordmark),
+ * Type: Forum for names and titles,
  * IBM Plex Mono for everything you read.
  */
 
@@ -263,7 +263,7 @@ main:focus {
 }
 .wordmark {
   --shape: url('/assets/img/wordmark.svg');
-  aspect-ratio: 924 / 85;
+  aspect-ratio: 256.32 / 102.5;
   height: 1em;
 }
 .emblem {
@@ -418,7 +418,7 @@ main:focus {
   height: 26px;
 }
 .masthead__wordmark {
-  height: 11px;
+  height: 40px;
 }
 .nav__list {
   display: flex;
@@ -544,7 +544,7 @@ main:focus {
 }
 .wordmark--crown {
   display: block;
-  width: min(26rem, 76vw);
+  width: min(30rem, 82vw);
   height: auto;
   color: var(--fg);
 }

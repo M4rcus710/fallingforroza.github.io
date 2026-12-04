@@ -153,4 +153,4 @@ using another service, the privacy policy has to say so.
 
 Forum (Denis Masharov) and IBM Plex Mono (IBM), both under the SIL Open Font License,
 see `assets/fonts/`.
-The wordmark and the emblem are the band's own logo, traced from the original files.
+The logo (`assets/img/wordmark.svg`) and the rose emblem are the band's own.

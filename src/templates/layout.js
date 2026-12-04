@@ -11,7 +11,7 @@ const NAV = [
   { href: '/about/', label: 'About', key: 'about' },
 ];
 
-/** The band's wordmark (the traced logo), drawn by CSS from assets/img/wordmark.svg. */
+/** The band's logo ("Falling For Roza" in two lines), drawn by CSS from assets/img/wordmark.svg. */
 export const wordmark = (className = '') =>
   html`<span class="wordmark ${className}" role="img" aria-label="Falling For Roza"></span>`;
 
